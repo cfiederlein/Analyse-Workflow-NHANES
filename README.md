@@ -2,7 +2,7 @@
 
 Dieses Repository enthält die ergänzende Dokumentation zur Hausarbeit
 
-**„Qualitätssicherung und Erklärbarkeit in der Datenwissenschaft – Reproduzierbarer Analyse-Workflow: Auswirkungen fehlender Werte und ihrer Behandlung (NHANES, Diabetes-Klassifikation)“**
+**„Auswirkungen fehlender Werte und ihrer Behandlung auf Modellgüte und Interpretierbarkeit – eine empirische Untersuchung am NHANES-Datensatz“**
 
 ## Inhalt
 
