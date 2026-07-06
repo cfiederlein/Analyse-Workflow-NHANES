@@ -15,4 +15,3 @@ Der Workflow dokumentiert die einzelnen Schritte der Datenaufbereitung, der Anal
 
 Der zugrunde liegende R-/Quarto-Quellcode wird nicht veröffentlicht. Das bereitgestellte PDF dient ausschließlich als ergänzende Dokumentation der durchgeführten Analyse.
 
-Autorin: Christina Müller
